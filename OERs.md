@@ -1,6 +1,3 @@
-OERs
-====
-
 Main Concept
 ------------
 
